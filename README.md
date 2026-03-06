@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey there, I'm Derek Phillips! 👋
 
-<!--
-**Drsp8106/Drsp8106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student at William Jewell College!
 
-Here are some ideas to get you started:
+## 🛠️ Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Languages: JavaScript, Python, HTML
+
+- Currently Learning: React, Node.js
+
+- Tools: VS Code, GitHub
+
+## 🌱 What I'm Currently Working On
+
+- Carrer navigation
+
+- Creating a personal portfolio
+
+## 📫 Let's Connect
+
+- **LinkedIn**: [Derek Phillips]([url](https://www.linkedin.com/in/derek-phillips-b042a7280/))
+
+- **Email**: drsphillips81@gmail.com
+
+
+## 🚀 Featured Projects
+
+- **Tech**: JavaScript, HTML/CSS, REST APIs
+
+- [Python Football Game](https://github.com/Drsp8106/Football-game)
